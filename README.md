@@ -18,7 +18,7 @@ This is the Codex edition of AutoXPP. The skill content is kept in sync with the
    ```
 3. Start a new session, then configure your API key:
    ```
-   $autoxpp-setup-api-key ak_your_key_here
+   $autoxpp:autoxpp-setup-api-key ak_your_key_here
    ```
 
 Don't have a key? Get one free at <https://xplusplus.ai/autoxpp.html>. Premium skills need an AutoXPP Pro subscription.
@@ -28,7 +28,7 @@ Don't have a key? Get one free at <https://xplusplus.ai/autoxpp.html>. Premium s
 Before invoking any premium skill in a conversation, initialize the session once:
 
 ```
-$autoxpp-init-session
+$autoxpp:autoxpp-init-session
 ```
 
 ## Skills

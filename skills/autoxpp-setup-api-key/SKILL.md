@@ -18,7 +18,7 @@ First, try to call the `autoxpp` MCP tool `validate_license`.
 
 ## Step 2: Get the API key
 
-If the user provided a key as an argument (e.g. `$autoxpp-setup-api-key ak_xxxxxxxx`), use that.
+If the user provided a key as an argument (e.g. `$autoxpp:autoxpp-setup-api-key ak_xxxxxxxx`), use that.
 
 Otherwise, ask the user for their key. It should start with `ak_` (e.g. `ak_xxxxxxxx`). If they don't have one, direct them to https://xplusplus.ai/autoxpp.html to get one. A key is free and covers the free skills; premium skills need an AutoXPP Pro subscription.
 
@@ -50,7 +50,7 @@ Then set `AUTOXPP_API_KEY=<API_KEY>` in the environment before launching Codex.
 
 After saving `config.toml`, tell the user:
 1. Restart Codex (or start a new session) for the MCP server to connect.
-2. Run `$autoxpp-setup-api-key` again to validate the connection.
+2. Run `$autoxpp:autoxpp-setup-api-key` again to validate the connection.
 
 ## Notes
 
