@@ -21,7 +21,7 @@ This is the Codex edition of AutoXPP. The skill content is kept in sync with the
    $autoxpp-setup-api-key ak_your_key_here
    ```
 
-Don't have a key? Subscribe at <https://xplusplus.ai/autoxpp.html>.
+Don't have a key? Get one free at <https://xplusplus.ai/autoxpp.html>. Premium skills need an AutoXPP Pro subscription.
 
 ## First run
 
