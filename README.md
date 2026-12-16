@@ -52,7 +52,7 @@ $autoxpp-init-session
 | `autoxpp-tester` | Test execution & reporting |
 | `autoxpp-watchdog` | Stall detection |
 
-**Free** (no API key required)
+**Free** (require an AutoXPP API key)
 
 - `autoxpp-browser-v2`
 - `autoxpp-azure-devops`
@@ -67,7 +67,7 @@ $autoxpp-init-session
 
 - [Codex](https://chatgpt.com/codex/) (CLI, ChatGPT desktop app, or IDE extension)
 - Windows with Visual Studio 2022 for build/deploy skills
-- An AutoXPP Pro API key for premium skills
+- An AutoXPP API key for all skills; premium skills need AutoXPP Pro
 
 ## Support
 

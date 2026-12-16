@@ -5,7 +5,7 @@ description: Use when the user asks to read, query, or interact with Azure DevOp
 
 # AutoXPP Azure DevOps
 
-AI-powered D365 F&O skill by XPLUSPLUS.AI. Free — no API key or subscription required.
+AI-powered D365 F&O skill by XPLUSPLUS.AI. Free — requires an AutoXPP API key.
 
 ## How to activate
 
