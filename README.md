@@ -45,7 +45,6 @@ $autoxpp-init-session
 | `autoxpp-load-lifecycle` | Lifecycle bootloader |
 | `autoxpp-load-qa-engineer` | Role: QA Engineer |
 | `autoxpp-load-senior-fo-dev` | Role: Senior FO Developer |
-| `autoxpp-quality-supervisor` | Epistemic auditor |
 | `autoxpp-req-analyzer` | Requirement decomposition |
 | `autoxpp-test-composer` | Test case generation |
 | `autoxpp-test-data-seeder` | Background data seeding |
