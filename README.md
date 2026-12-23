@@ -21,11 +21,11 @@ This is the Codex edition of AutoXPP. The skill content is kept in sync with the
    $autoxpp:autoxpp-setup-api-key ak_your_key_here
    ```
 
-Don't have a key? Get one free at <https://xplusplus.ai/autoxpp.html>. Premium skills need an AutoXPP Pro subscription.
+Don't have a key? Get one at <https://xplusplus.ai/autoxpp.html>. The skills need an AutoXPP Pro subscription.
 
 ## First run
 
-Before invoking any premium skill in a conversation, initialize the session once:
+Before using the development skills in a conversation, initialize the session once:
 
 ```
 $autoxpp:autoxpp-init-session
@@ -33,7 +33,7 @@ $autoxpp:autoxpp-init-session
 
 ## Skills
 
-**Premium** (require an AutoXPP Pro API key)
+All skills require an AutoXPP Pro API key.
 
 | Skill | Purpose |
 |-------|---------|
@@ -50,15 +50,12 @@ $autoxpp:autoxpp-init-session
 | `autoxpp-test-data-seeder` | Background data seeding |
 | `autoxpp-tester` | Test execution & reporting |
 | `autoxpp-watchdog` | Stall detection |
+| `autoxpp-browser-v2` | D365 F&O browser automation |
+| `autoxpp-azure-devops` | Azure DevOps work items, comments and attachments |
+| `autoxpp-sql-jit` | Temporary read-only SQL credentials |
+| `autoxpp-ude-switch` | Switch VS 2022 between D365 environments |
 
-**Free** (require an AutoXPP API key)
-
-- `autoxpp-browser-v2`
-- `autoxpp-azure-devops`
-- `autoxpp-sql-jit`
-- `autoxpp-ude-switch`
-
-**Onboarding** (free)
+**Onboarding**
 
 - `autoxpp-setup-api-key` — configure your API key and MCP connection
 
@@ -66,7 +63,7 @@ $autoxpp:autoxpp-init-session
 
 - [Codex](https://chatgpt.com/codex/) (CLI, ChatGPT desktop app, or IDE extension)
 - Windows with Visual Studio 2022 for build/deploy skills
-- An AutoXPP API key for all skills; premium skills need AutoXPP Pro
+- An AutoXPP Pro API key
 
 ## Support
 

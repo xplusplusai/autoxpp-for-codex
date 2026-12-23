@@ -1,6 +1,6 @@
 {
   "name": "autoxpp",
-  "version": "1.5.19",
+  "version": "1.5.20",
   "description": "Autonomous D365 F&O development engine — X++ coding, building, testing, browser automation",
   "author": {
     "name": "XPLUSPLUS.AI",
@@ -14,7 +14,7 @@
   "interface": {
     "displayName": "AutoXPP",
     "shortDescription": "Autonomous D365 Finance & Operations development engine for X++",
-    "longDescription": "AI-powered D365 F&O development: X++ coding, VS 2022 build & deploy, test authoring and execution, and browser automation. Requires an AutoXPP API key; premium skills need AutoXPP Pro.",
+    "longDescription": "AI-powered D365 F&O development: X++ coding, VS 2022 build & deploy, test authoring and execution, and browser automation. Requires an AutoXPP Pro API key.",
     "developerName": "XPLUSPLUS.AI",
     "category": "development",
     "websiteURL": "https://xplusplus.ai/autoxpp.html",
