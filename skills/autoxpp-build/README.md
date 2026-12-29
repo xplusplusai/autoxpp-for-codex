@@ -48,6 +48,6 @@ Without this skill, every iteration of the code → build → test → fix cycle
 | Parameter | Resolution | Description |
 |-----------|-----------|-------------|
 | `{ModelName}` | Caller param → git auto-detect → ask user | Which model to build |
-| `{SyncDatabase}` | Auto-detect from changed artifact types → ask user | Schema changes (AxTable, AxEdt, AxView, etc.) need sync; code-only (AxClass, AxForm) does not |
+| `{SyncDatabase}` | Caller parameter → auto-detect from changed artifact types → ask user | Schema changes (AxTable, AxEdt, AxView, etc.) need sync; code-only (AxClass, AxForm) does not |
 | Online deploy | No parameter: `full_build_flow.ps1` detects the environment type | **UDE**: on. **OneBox**: off, and Phase B (deploy monitoring) is skipped. Override with `envType` in `ude-configs.json`. |
 
