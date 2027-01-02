@@ -15,7 +15,7 @@ This skill is built for **data validation and investigation only** — never for
 Two layers enforce read-only:
 
 1. **Database role** — the JIT credentials use the SQL `Reader` role. The database itself rejects write operations.
-2. **Script-level guard** — the query script rejects any statement starting with `INSERT`, `UPDATE`, `DELETE`, `DROP`, `ALTER`, `CREATE`, `TRUNCATE`, `EXEC`, or `MERGE` before it reaches the database. It also injects `TOP 1000` on unbounded `SELECT` queries to prevent runaway result sets.
+2. **Script-level guard** — the query script rejects every text that is not a plain `SELECT` before it reaches the database, and rolls back each query. It also injects `TOP 1000` on unbounded `SELECT` queries to prevent runaway result sets.
 
 For write operations, use OData or the D365 UI — never SQL.
 
